@@ -1,0 +1,13 @@
+Ombra Lite — image credits
+
+All four photographs were generated with Google Gemini in December 2026 for
+this template. They are not photographs of a real place and no real person
+appears in them.
+
+hero.jpg         16:9  the top of the page
+cat-coffee.jpg    3:4  menu category: coffee
+cat-brunch.jpg    3:4  menu category: brunch
+cat-pastry.jpg    3:4  menu category: pastry
+
+Replace them with pictures of your own cafe. Keep the proportions and the
+layout does not move.
